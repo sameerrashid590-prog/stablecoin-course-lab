@@ -1,5 +1,13 @@
 # Patrick Collins stablecoin study
 
+## Exercise recorded in Foundry
+
+The earlier testLiquidationPayoutIsCorrect trace recorded 10 mock WETH deposited against 100 DSC debt. After the mock price fell to $18, the health factor reached 0.9. The liquidator covered 100 DSC and received about 6.111 WETH. That test exercised an ERC-20 collateral engine.
+
+## Separate practice implementation
+
+The later CourseDollar example below instead takes native ETH. A passing test from the earlier course project does not establish a passing test for this implementation.
+
 Independent, single-collateral exercise based on the overcollateralization and health-factor lessons in Patrick Collins’ [Foundry DeFi course project](https://github.com/Cyfrin/foundry-defi-stablecoin-cu). It uses native ETH and a Chainlink-compatible ETH/USD feed. Each dollar of debt requires at least two dollars of collateral. A liquidator burns their own dollars to cover another position’s debt and receives collateral with a 10% bonus. The included local test supplies a fixed-price feed. Severe price gaps can leave bad debt; this teaching model has no insolvency backstop. Run `forge test`.
 
 ## Origin
