@@ -1,5 +1,17 @@
 # Patrick Collins stablecoin study
 
+## Course contracts
+
+[Open the stablecoin token, collateral engine and oracle library](./course/src/). These Solidity files and the Foundry configuration come from Patrick Collins’ Cyfrin course at [revision f04bb04](https://github.com/Cyfrin/foundry-defi-stablecoin-cu/tree/f04bb04a77e4aa4390e6df38b0dc0c214c5a7c6a). The course folder contains the contract sources. For the course’s tests, scripts and matching dependencies, run:
+
+```bash
+git clone https://github.com/Cyfrin/foundry-defi-stablecoin-cu.git
+cd foundry-defi-stablecoin-cu
+git checkout f04bb04a77e4aa4390e6df38b0dc0c214c5a7c6a
+git submodule update --init --recursive
+forge test
+```
+
 ## Recovered assignment
 
 The course discussion identifies the exact upstream repository and clone instructions. The original local revision and local edits remain unverified.
